@@ -1,6 +1,9 @@
 # Full Stack FastAPI Template
 
-**Created by: Prashant Mishra**
+Customized and maintained by **Prashant Mishra**.
+
+- GitHub: [Prashant7490](https://github.com/Prashant7490)
+- LinkedIn: [prashant-mishra-862593171](https://www.linkedin.com/in/prashant-mishra-862593171)
 
 <a href="https://github.com/prashantmishra/full-stack-fastapi-template/actions?query=workflow%3A%22Test+Docker+Compose%22" target="_blank"><img src="https://github.com/prashantmishra/full-stack-fastapi-template/workflows/Test%20Docker%20Compose/badge.svg" alt="Test Docker Compose"></a>
 <a href="https://github.com/prashantmishra/full-stack-fastapi-template/actions?query=workflow%3A%22Test+Backend%22" target="_blank"><img src="https://github.com/prashantmishra/full-stack-fastapi-template/workflows/Test%20Backend/badge.svg" alt="Test Backend"></a>
@@ -30,23 +33,23 @@
 
 ### Dashboard Login
 
-[![API docs](img/login.png)](https://github.com/prashantmishra/full-stack-fastapi-template)
+[![API docs](img/login.png)](https://github.com/Prashant7490/FastApi_Template)
 
 ### Dashboard - Admin
 
-[![API docs](img/dashboard.png)](https://github.com/prashantmishra/full-stack-fastapi-template)
+[![API docs](img/dashboard.png)](https://github.com/Prashant7490/FastApi_Template)
 
 ### Dashboard - Items
 
-[![API docs](img/dashboard-items.png)](https://github.com/prashantmishra/full-stack-fastapi-template)
+[![API docs](img/dashboard-items.png)](https://github.com/Prashant7490/FastApi_Template)
 
 ### Dashboard - Dark Mode
 
-[![API docs](img/dashboard-dark.png)](https://github.com/prashantmishra/full-stack-fastapi-template)
+[![API docs](img/dashboard-dark.png)](https://github.com/Prashant7490/FastApi_Template)
 
 ### Interactive API Documentation
 
-[![API docs](img/docs.png)](https://github.com/prashantmishra/full-stack-fastapi-template)
+[![API docs](img/docs.png)](https://github.com/Prashant7490/FastApi_Template)
 
 ## How To Use It
 
